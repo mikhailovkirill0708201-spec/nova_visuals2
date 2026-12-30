@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "nova_visuals",
+  "version": "1.3.0",
+  "name": "Nova Visuals",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.novavisuals.NovaVisuals"
+    ]
+  },
+  "mixins": [
+    "nova_visuals.mixins.json",
+    "nova_visuals_optional.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "fabricloader": ">=0.16.0"
+  }
+}

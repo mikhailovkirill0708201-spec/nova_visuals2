@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "dev.novavisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FireMixin",
+    "FogMixin",
+    "ItemPhysicsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
